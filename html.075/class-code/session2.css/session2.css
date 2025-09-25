@@ -1,0 +1,28 @@
+h1{
+}
+.fir{
+    color: red;
+}
+#sec{
+    color: green;
+}
+header{
+background-color: silver;
+height: 800px;
+width: 90%;
+display: flex;
+margin-left: 60px;
+
+}
+section,.div{
+background-color: aqua;
+height:400px ;
+width: 40;
+
+}
+.div{
+margin-left: 300px;
+margin-top: 100px;
+
+
+}
